@@ -4,6 +4,10 @@
 [![rank](https://make.fun/badge/best-arcade-game-20261201-2000/usb-star001/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 [![reward](https://make.fun/badge/best-arcade-game-20261201-2000/usb-star001/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 
+**[▶ Play Neon Market Rush in your browser](https://usb-star001.github.io/best-arcade-game-20261201-2000/)** — no install, works on phone and desktop.
+
+[![Neon Market Rush cover](screenshots/1-play.jpg)](https://usb-star001.github.io/best-arcade-game-20261201-2000/)
+
 **Neon Market Rush** — ride a hover-scooter down a neon night-market street,
 catch glowing order lanterns, dodge stalls, noodle carts and rival courier
 drones, and survive wave after wave of rush hour. An original arcade game for
